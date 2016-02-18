@@ -8,7 +8,7 @@ regression testing comes to mind... though... what tools would be using DECOY as
 
 ### ETL cross-checking
 
-One group is ETL from DESynPuf CMS data to PCORnet CDM. Meanwhile, the OMOP/OHDSI community has converted DESynPuf to OMOP CDM and are working on OMOP to PCORNet CDM. Do they produce the same thing?
+One group is ETL from [DE-SynPUF CMS data](https://www.cms.gov/Research-Statistics-Data-and-Systems/Downloadable-Public-Use-Files/SynPUFs/DE_Syn_PUF.html) to PCORnet CDM. Meanwhile, the OMOP/OHDSI community has developed a [conversion from DE-SynPUF to OMOP CDM](http://www.ltscomputingllc.com/product/synpuf-1k-dataset-cdmv5-format/) and are working on [OMOP to PCORNet CDM](https://github.com/OHDSI/OMOPV4_PCORNetV1_ETL). Do they produce the same thing?
 
 ![ETL diagram](http://g.gravizo.com/g?
 digraph G {
